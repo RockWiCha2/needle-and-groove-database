@@ -1,0 +1,4 @@
+-- No explicitly defined indexes exist in the original database.
+-- UNIQUE constraints automatically create sqlite_autoindex_Customers_1,
+-- sqlite_autoindex_Genres_1 and sqlite_autoindex_Payments_1.
+-- SQLite recreates these when 01_schema.sql is executed.
